@@ -1,5 +1,3 @@
-# ecommerce-sales-analysis
-SQL and Python analysis of Brazilian e-commerce data (Olist): orders, customers, reviews and delivery
 # 🛒 E-commerce Sales Analysis (SQL + Python)
 
 Analysis of about 100,000 orders from Olist, a Brazilian online marketplace (2016–2018).
